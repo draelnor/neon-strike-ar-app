@@ -1,20 +1,21 @@
-# Neon Strike AR
+# Rikovolt
+
+Раньше игра называлась Neon Strike AR.
 
 AR-шутер для Android: дроны летают прямо в вашей комнате, а вы сбиваете их, глядя через камеру телефона.
 
 **[Скачать последнюю версию (APK, 111 МБ)](https://github.com/draelnor/neon-strike-ar-app/releases/latest/download/NeonStrike.apk)**
 
-![Главный экран](images/menu.png)
-![Скины](images/skins.png)
-![Бой с боссом](images/boss.png)
+<img src="images/menu.png" width="200" alt="Главный экран"> <img src="images/pass.png" width="200" alt="Боевой пропуск"> <img src="images/chest.png" width="200" alt="Содержимое сундука"> <img src="images/boss.png" width="200" alt="Бой с боссом">
 
 Снимки сделаны на компьютере; в телефоне вместо серой комнаты видна ваша.
 
 ## Что есть в игре
 - Бой с волнами дронов и боссами
-- 7 видов оружия, 3 гранаты, скины за игровые кредиты
+- 7 видов оружия пяти степеней редкости, 3 гранаты, скины. Всё за игровую валюту, покупок за деньги нет
+- Бесплатный боевой пропуск с заданиями и сундуки за бои
 - Общий рейтинг и аккаунты (по желанию)
-- Лобби с телефонами поблизости, без интернета. Сам бой по сети ещё в разработке
+- Лобби с телефонами поблизости, без интернета: бой начинается, когда готовы все, каждый отбивает волны у себя, затем сравниваются очки
 
 Это пробная версия, возможны ошибки.
 
@@ -45,4 +46,4 @@ AR-шутер для Android: дроны летают прямо в вашей �
 ## Права
 Исходный код не публикуется. Игру можно скачивать и играть бесплатно. Все права на неё принадлежат автору.
 
-Внутри используются Unity, ARCore, Google Play Services и [MediaPipe](https://github.com/google-ai-edge/mediapipe) с моделями Google (лицензия [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)).
+Шрифт [Exo 2](https://github.com/googlefonts/Exo-2.0) (лицензия [SIL OFL 1.1](https://openfontlicense.org)). Внутри используются Unity, ARCore, Google Play Services и [MediaPipe](https://github.com/google-ai-edge/mediapipe) с моделями Google (лицензия [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0)).
