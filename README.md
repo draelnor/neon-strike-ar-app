@@ -4,7 +4,7 @@
 
 AR-шутер для Android: механические насекомые летают прямо в вашей комнате, а вы сбиваете их, глядя через камеру телефона.
 
-**[Скачать последнюю версию (APK, 138 МБ)](https://github.com/draelnor/neon-strike-ar-app/releases/latest/download/NeonStrike.apk)**
+**[Скачать последнюю версию (APK, 139 МБ)](https://github.com/draelnor/neon-strike-ar-app/releases/latest/download/NeonStrike.apk)**
 
 <img src="images/menu.png" width="200" alt="Главный экран"> <img src="images/beetle.png" width="200" alt="Жук-носорог"> <img src="images/boss.png" width="200" alt="Матка роя"> <img src="images/reload.png" width="200" alt="Перезарядка руками в перчатках"> <img src="images/pass.png" width="200" alt="Боевой пропуск">
 
